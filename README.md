@@ -22,12 +22,12 @@ Full-stack software engineer with a background in finance. Currently building en
 #### Personal GitHub Stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/output/generated/overview.svg#gh-dark-mode-only" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/output/generated/overview.svg#gh-light-mode-only" />
-  <img src="https://raw.githubusercontent.com/ATunaMelt/github-stats/output/generated/overview.svg" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/master/generated/overview.svg#gh-dark-mode-only" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/master/generated/overview.svg#gh-light-mode-only" />
+  <img src="https://raw.githubusercontent.com/ATunaMelt/github-stats/master/generated/overview.svg" alt="GitHub Stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/output/generated/languages.svg#gh-dark-mode-only" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/output/generated/languages.svg#gh-light-mode-only" />
-  <img src="https://raw.githubusercontent.com/ATunaMelt/github-stats/output/generated/languages.svg" alt="Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/master/generated/languages.svg#gh-dark-mode-only" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ATunaMelt/github-stats/master/generated/languages.svg#gh-light-mode-only" />
+  <img src="https://raw.githubusercontent.com/ATunaMelt/github-stats/master/generated/languages.svg" alt="Languages" />
 </picture>
