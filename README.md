@@ -1,6 +1,4 @@
-### Hey, I'm ATunaMelt
-
-Full-stack software engineer with a background in finance. Currently building enterprise SaaS platforms at scale. AI-native developer — I orchestrate teams of coding agents and build automation that ships production code.
+Full-stack software engineer with a background in finance. Currently building enterprise SaaS platforms at scale.
 
 #### What I Build
 
